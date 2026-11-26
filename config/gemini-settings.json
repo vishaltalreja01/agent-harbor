@@ -1,0 +1,7 @@
+{
+  "security": { "auth": { "selectedType": "oauth-personal", "enforcedType": "oauth-personal", "useExternal": false } },
+  "hooksConfig": { "enabled": false },
+  "tools": { "core": ["read_file", "read_many_files", "list_directory", "glob", "grep_search", "write_file", "replace", "write_todos"] },
+  "mcpServers": {},
+  "telemetry": { "enabled": false }
+}

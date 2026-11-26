@@ -1,0 +1,24 @@
+{
+  "name": "agent-harbor",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vishaltalreja01/agent-harbor.git"
+  },
+  "type": "module",
+  "description": "Local Cezar platform with subscription-only providers and publication guards",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node scripts/start-cezar.mjs",
+    "dashboard": "node scripts/start-cezar.mjs",
+    "configure": "node scripts/configure-provider.mjs",
+    "login:gemini": "node scripts/login-gemini.mjs",
+    "connect:gemini": "node scripts/activate-gemini-google.mjs",
+    "service:install": "node scripts/install-service.mjs",
+    "test": "node --test test/*.test.mjs",
+    "demo": "node scripts/demo.mjs"
+  }
+}
